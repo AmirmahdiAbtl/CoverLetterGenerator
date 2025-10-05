@@ -1,0 +1,7 @@
+crawler.py
+cover_letter.pdf
+cover_letter.tex
+cover_letter_template.txt
+/__pycache__
+.env
+/services/__pycache__
